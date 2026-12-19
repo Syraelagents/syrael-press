@@ -35,10 +35,11 @@ window.MANGA_CATALOG = [
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2015.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2016.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2017.png",
-          "manga/eby/01/TAC%20-%2012%20-%20Planche%2018.png",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2017b.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2019.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2020.png",
-          "manga/eby/01/TAC%20-%2012%20-%20Planche%2021.png"
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2021.png",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2022.png"
         ]
       },
       {
