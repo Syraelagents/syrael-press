@@ -19,9 +19,9 @@ window.MANGA_CATALOG = [
         "title": "Part 1",
         "pages": [
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2001.png",
-          "manga/eby/01/TAC%20-%2012%20-%20Planche%2002.png",
-          "manga/eby/01/TAC%20-%2012%20-%20Planche%2003bis.png",
-          "manga/eby/01/TAC%20-%2012%20-%20Planche%2004.png",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2002.webp",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2003.png",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2004.webp",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2005.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2006.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2007.png",
@@ -29,14 +29,16 @@ window.MANGA_CATALOG = [
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2009.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2010.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2011.png",
-          "manga/eby/01/TAC%20-%2012%20-%20Planche%2012.png",
-          "manga/eby/01/TAC%20-%2012%20-%20Planche%2013.png",
-          "manga/eby/01/TAC%20-%2012%20-%20Planche%2014%20(2).png",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2012.webp",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2013.webp",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2014.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2015.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2016.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2017.png",
           "manga/eby/01/TAC%20-%2012%20-%20Planche%2018.png",
-          "manga/eby/01/TAC%20-%2012%20-%20Planche%2019.png"
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2019.png",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2020.png",
+          "manga/eby/01/TAC%20-%2012%20-%20Planche%2021.png"
         ]
       },
       {
