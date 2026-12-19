@@ -148,7 +148,15 @@ window.MANGA_CATALOG = [
           "manga/eby/07/EbY%20-%2007%20-%20Planche%2005.png",
           "manga/eby/07/EbY%20-%2007%20-%20Planche%2006.png",
           "manga/eby/07/EbY%20-%2007%20-%20Planche%2007.png",
-          "manga/eby/07/EbY%20-%2007%20-%20Planche%2008.png"
+          "manga/eby/07/EbY%20-%2007%20-%20Planche%2008.png",
+          "manga/eby/07/EbY%20-%2007%20-%20Planche%2009.png",
+          "manga/eby/07/EbY%20-%2007%20-%20Planche%2010.png",
+          "manga/eby/07/EbY%20-%2007%20-%20Planche%2011.png",
+          "manga/eby/07/EbY%20-%2007%20-%20Planche%2012.png",
+          "manga/eby/07/EbY%20-%2007%20-%20Planche%2013.png",
+          "manga/eby/07/EbY%20-%2007%20-%20Planche%2014.png",
+          "manga/eby/07/EbY%20-%2007%20-%20Planche%2015.png",
+          "manga/eby/07/EbY%20-%2007%20-%20Planche%2016.png"
         ]
       }
     ]
