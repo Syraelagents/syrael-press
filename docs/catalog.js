@@ -48,8 +48,8 @@ window.MANGA_CATALOG = [
         "pages": [
           "manga/eby/02/TAC%20-%2013%20-%20Planche%2001.png",
           "manga/eby/02/TAC%20-%2013%20-%20Planche%2002.png",
-          "manga/eby/02/TAC%20-%2013%20-%20Planche%2003.png",
-          "manga/eby/02/TAC%20-%2013%20-%20Planche%2004b.png",
+          "manga/eby/02/TAC%20-%2013%20-%20Planche%2003.webp",
+          "manga/eby/02/TAC%20-%2013%20-%20Planche%2004.png",
           "manga/eby/02/TAC%20-%2013%20-%20Planche%2005.png",
           "manga/eby/02/TAC%20-%2013%20-%20Planche%2006.png",
           "manga/eby/02/TAC%20-%2013%20-%20Planche%2007.png",
